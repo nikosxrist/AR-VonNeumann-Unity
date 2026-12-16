@@ -14,6 +14,8 @@
 **/[Ll]ogs/
 **/[Uu]ser[Ss]ettings/
 *.log
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+*_BurstDebugInformation_DoNotShip/UpgradeLog.htm
 
 # Memory Profiler generated files
 # MemoryCaptures can get excessive in size
