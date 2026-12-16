@@ -20,7 +20,7 @@ public class DraggableModule : MonoBehaviour
 
     private Camera mainCam;
     private bool isDragging = false;
-    private bool isSnapped = false;
+    public bool isSnapped = false;
     private Plane dragPlane;
     private Vector3 offset;
 
