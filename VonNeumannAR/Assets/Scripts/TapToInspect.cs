@@ -36,6 +36,9 @@ public class TapToInspect : MonoBehaviour
         Ray ray = cam.ScreenPointToRay(screenPosition);
         if (Physics.Raycast(ray, out RaycastHit hit, 10f))
         {
+            DraggableModule draggable = hit.transform.GetComponentInParent<DraggableModule>();
+            if (draggable != null && !draggable.isSnapped) return;
+
             string hitName = hit.collider.gameObject.name.ToUpper();
 
             if (hitName.Contains("ALU"))
